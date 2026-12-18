@@ -1,0 +1,26 @@
+[
+  {
+    "TenantId": "54b708be-a187-41a9-bb08-c8f8d95d5e2f",
+    "SourceSystem": "OpsManager",
+    "TimeGenerated": "2025-02-24T14:25:02.2057707Z",
+    "Source": "Microsoft-Windows-Sysmon",
+    "EventLog": "Microsoft-Windows-Sysmon/Operational",
+    "Computer": "dc1-mon",
+    "EventLevel": 4,
+    "EventLevelName": "Information",
+    "EventID": 1,
+    "EventCategory": 1,
+    "CommandLine": "powershell.exe -NoProfile -Command \"Write-Output 'sysmon-test:^^^^^'\"",
+    "ParameterXml": "<Param>-</Param><Param>2025-02-24 14:25:02.199</Param><Param>{3d7a6f6f-813e-67bc-9a01-000000000300}</Param><Param>1128</Param><Param>C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe</Param><Param>-</Param><Param>Windows PowerShell</Param><Param>Microsoft Windows Operating System</Param><Param>Microsoft Corporation</Param><Param>PowerShell.EXE</Param><Param>powershell.exe -NoProfile -Command \"Write-Output 'sysmon-test:^^^^^'\"</Param><Param>C:\\Users\\testuser\\</Param><Param>CONTOSO\\testuser</Param><Param>{3d7a6f6f-804b-67bc-e703-000000000000}</Param><Param>0x2a51b</Param><Param>1</Param><Param>Medium</Param><Param>-</Param><Param>{3d7a6f6f-813d-67bc-9901-000000000300}</Param><Param>2460</Param><Param>C:\\Windows\\explorer.exe</Param><Param>C:\\Windows\\Explorer.EXE</Param><Param>CONTOSO\\testuser</Param>",
+    "EventData": "<DataItem Type=\"System.XmlData\" time=\"2025-02-24T14:25:02.205770700Z\" sourceHealthServiceId=\"1f1a93bd-0db8-40a2-87fb-7c7c5393226e\"><EventData xmlns=\"http://schemas.microsoft.com/win/2004/08/events/event\"><Data Name=\"RuleName\">-</Data><Data Name=\"UtcTime\">2025-02-24 14:25:02.199</Data><Data Name=\"ProcessGuid\">{3d7a6f6f-813e-67bc-9a01-000000000300}</Data><Data Name=\"ProcessId\">1128</Data><Data Name=\"Image\">C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe</Data><Data Name=\"FileVersion\">-</Data><Data Name=\"Description\">Windows PowerShell</Data><Data Name=\"Product\">Microsoft Windows Operating System</Data><Data Name=\"Company\">Microsoft Corporation</Data><Data Name=\"OriginalFileName\">PowerShell.EXE</Data><Data Name=\"CommandLine\">powershell.exe -NoProfile -Command \"Write-Output 'sysmon-test:^^^^^'\"</Data><Data Name=\"CurrentDirectory\">C:\\Users\\testuser\\</Data><Data Name=\"User\">CONTOSO\\testuser</Data><Data Name=\"LogonGuid\">{3d7a6f6f-804b-67bc-e703-000000000000}</Data><Data Name=\"LogonId\">0x2a51b</Data><Data Name=\"TerminalSessionId\">1</Data><Data Name=\"IntegrityLevel\">Medium</Data><Data Name=\"Hashes\">-</Data><Data Name=\"ParentProcessGuid\">{3d7a6f6f-813d-67bc-9901-000000000300}</Data><Data Name=\"ParentProcessId\">2460</Data><Data Name=\"ParentImage\">C:\\Windows\\explorer.exe</Data><Data Name=\"ParentCommandLine\">C:\\Windows\\Explorer.EXE</Data><Data Name=\"ParentUser\">CONTOSO\\testuser</Data></EventData></DataItem>",
+    "RenderedDescription": "Process Create: RuleName: - UtcTime: 2025-02-24 14:25:02.199 ProcessGuid: {3d7a6f6f-813e-67bc-9a01-000000000300} ProcessId: 1128 Image: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe FileVersion: - Description: Windows PowerShell Product: Microsoft Windows Operating System Company: Microsoft Corporation OriginalFileName: PowerShell.EXE CommandLine: powershell.exe -NoProfile -Command \"Write-Output 'sysmon-test:^^^^^'\" CurrentDirectory: C:\\Users\\testuser\\ User: CONTOSO\\testuser LogonGuid: {3d7a6f6f-804b-67bc-e703-000000000000} LogonId: 0x2A51B TerminalSessionId: 1 IntegrityLevel: Medium Hashes: - ParentProcessGuid: {3d7a6f6f-813d-67bc-9901-000000000300} ParentProcessId: 2460 ParentImage: C:\\Windows\\explorer.exe ParentCommandLine: C:\\Windows\\Explorer.EXE ParentUser: CONTOSO\\testuser",
+    "AzureDeploymentID": "",
+    "Role": "",
+    "UserName": "S-1-5-21-1000000000-2000000000-3000000000-1101",
+    "Message": "",
+    "MG": "00000000-0000-0000-0000-000000000001",
+    "ManagementGroupName": "AOI-54b708be-a187-41a9-bb08-c8f8d95d5e2f",
+    "Type": "Event",
+    "_ResourceId": "/subscriptions/562db19c-f304-45df-8cc6-e93f7daed8cb/resourcegroups/purplecloud-00o69/providers/microsoft.compute/virtualmachines/dc1"
+  }
+]
